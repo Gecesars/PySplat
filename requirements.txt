@@ -1,0 +1,10 @@
+PySide6
+pyqtdarktheme
+numpy
+numba
+folium
+rasterio
+geopandas
+shapely
+pyqtgraph
+pytest

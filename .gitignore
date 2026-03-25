@@ -1,0 +1,30 @@
+# Environments
+venv/
+.env
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# PyInstaller
+build/
+dist/
+*.spec
+
+# PySplat specific Cache and temps
+data_cache/
+temp_map.html
+*.tiff
+*.tif
+*.sdf
+
+# IDE / Testing
+.vscode/
+.idea/
+.pytest_cache/
+.coverage
+htmlcov/
